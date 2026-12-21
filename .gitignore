@@ -36,3 +36,6 @@ Thumbs.db
 # Kento — nooit pushen
 docs/process/
 *.local.md
+
+# TypeScript build info
+*.tsbuildinfo
