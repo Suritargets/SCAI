@@ -269,6 +269,11 @@ footer a:hover { color: #00AEEF; }
 }
 .search-input:focus { border-color: #00AEEF; box-shadow: 0 0 0 3px rgba(0,174,239,0.1); background: white; }
 
+/* Admin dashboard */
+.admin-input:focus { outline: none; border-color: #0075BE; box-shadow: 0 0 0 3px rgba(0,117,190,0.12); }
+.admin-row:hover { background: #f8fafd; }
+.admin-nav-link:hover { background: rgba(255,255,255,0.06); }
+
 /* Responsive */
 @media (max-width: 900px) {
   .grid-2 { grid-template-columns: 1fr; }

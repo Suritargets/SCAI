@@ -1,4 +1,5 @@
 import { C } from "@/lib/constants";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata = {
   title: "Contact — SCAI",
@@ -52,16 +53,7 @@ export default function ContactPage() {
 
             <div className="card" style={{ padding: 36 }}>
               <h3 style={{ fontSize: "0.85rem", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#2B3990", marginBottom: 24 }}>Send a Message</h3>
-              <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-                <div className="grid-2" style={{ gap: 14 }}>
-                  <div><label>First Name</label><input type="text" placeholder="John" /></div>
-                  <div><label>Last Name</label><input type="text" placeholder="Doe" /></div>
-                </div>
-                <div><label>Email Address</label><input type="email" placeholder="john@company.sr" /></div>
-                <div><label>Subject</label><input type="text" placeholder="Membership information" /></div>
-                <div><label>Message</label><textarea rows={4} placeholder="Your message..." style={{ resize: "vertical" }} /></div>
-                <button className="btn-primary" style={{ padding: "14px" }}>Send Message</button>
-              </div>
+              <ContactForm />
             </div>
           </div>
         </div>
