@@ -25,6 +25,14 @@ export async function DELETE(_request: NextRequest, { params }: { params: { id: 
   const auth = await requireAdminOrResponse();
   if (auth instanceof NextResponse) return auth;
 
-  await db.delete(services).where(eq(services.id, Number(params.id)));
+  try {
+    await db.delete(services).where(eq(services.id, Number(params.id)));
+  } catch {
+    // Foreign key: er bestaan nog afspraken voor deze dienst
+    return NextResponse.json(
+      { error: "Deze dienst heeft afspraken en kan niet worden verwijderd. Zet de dienst op inactief." },
+      { status: 409 }
+    );
+  }
   return NextResponse.json({ ok: true });
 }
