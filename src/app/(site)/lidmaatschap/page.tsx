@@ -107,7 +107,7 @@ export default function LidmaatschapPage() {
               <p style={{ color: "#9CA3AF", fontSize: "0.8rem" }}>{MEMBERS.length} members registered with SCAI</p>
             </div>
             <a
-              href="/SCAI memberslist -  CA Register updated per 9 maart 2026 - website.pdf"
+              href={encodeURI("/member list 12nov 2026/SCAI memberslist -  CA Register updated per 12 nov 2024 -website.pdf")}
               download
               style={{
                 display: "inline-flex", alignItems: "center", gap: 8,
