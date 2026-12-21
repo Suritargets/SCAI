@@ -5,6 +5,7 @@ import { A } from "@/lib/adminTheme";
 
 const NAV = [
   { href: "/admin", label: "Dashboard", icon: "📊" },
+  { href: "/admin/afspraken", label: "Afspraken", icon: "🗓️" },
   { href: "/admin/contact", label: "Contact", icon: "✉️" },
 ];
 

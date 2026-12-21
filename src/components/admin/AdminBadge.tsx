@@ -11,7 +11,7 @@ const COLORS: Record<string, { bg: string; text: string }> = {
   read: { bg: "#f1f5f9", text: "#64748b" },
 };
 
-export default function AdminBadge({ status }: { status: string }) {
+export default function AdminBadge({ status, label }: { status: string; label?: string }) {
   const c = COLORS[status] ?? { bg: A.bgAlt, text: A.textMuted };
   return (
     <span
@@ -26,7 +26,7 @@ export default function AdminBadge({ status }: { status: string }) {
         textTransform: "capitalize",
       }}
     >
-      {status}
+      {label ?? status}
     </span>
   );
 }
