@@ -39,3 +39,6 @@ docs/process/
 
 # TypeScript build info
 *.tsbuildinfo
+
+.vercel
+.env*.local
