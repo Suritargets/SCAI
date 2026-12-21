@@ -5,15 +5,7 @@ import { A } from "@/lib/adminTheme";
 
 const NAV = [
   { href: "/admin", label: "Dashboard", icon: "📊" },
-  { href: "/admin/kalender", label: "Kalender", icon: "📅" },
-  { href: "/admin/afspraken", label: "Afspraken", icon: "🗓️" },
-  { href: "/admin/beschikbaarheid", label: "Beschikbaarheid", icon: "⏰" },
-  { href: "/admin/diensten", label: "Diensten", icon: "🧾" },
-  { href: "/admin/paginas", label: "Pagina's", icon: "📄" },
-  { href: "/admin/blog", label: "Blog", icon: "📰" },
-  { href: "/admin/media", label: "Media", icon: "🖼️" },
   { href: "/admin/contact", label: "Contact", icon: "✉️" },
-  { href: "/admin/instellingen", label: "Instellingen", icon: "⚙️" },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
