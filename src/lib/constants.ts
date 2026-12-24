@@ -277,4 +277,5 @@ export const MEMBERS = [
   { no: 51, firstName: "Surish", name: "Sardjoe", title: "CA", title2: "RA", gender: "M", organization: "SV-Audit Suriname N.V.", phone: "8777051", email: "info@svauditsuriname.sr", scaiNo: "SCAI 26 - 004", regDate: "01.06.2026" },
   { no: 52, firstName: "Kishan", name: "Royer", title: "CA", title2: "RA", gender: "M", organization: "Crowe Burgos Accountants N.V.", phone: "495000", email: "kishan.royer@crowe.sr", scaiNo: "SCAI 26 - 005", regDate: "04.09.2026" },
   { no: 53, firstName: "Joël", name: "Lutchman", title: "CA", title2: "RA", gender: "M", organization: "Lutchman & Co N.V.", phone: "474754", email: "jlutchman@lutchman-accountants.com", scaiNo: "SCAI 26 - 006", regDate: "04.09.2026" },
+  { no: 54, firstName: "Crystel", name: "Kalay Khan", title: "CA", title2: "ACCA", gender: "F", organization: "Crowe Burgos Accountants N.V.", phone: "495000", email: "crystel.kalaykhan@crowe.sr", scaiNo: "SCAI 26 - 007", regDate: "22.12.2026" },
 ];
